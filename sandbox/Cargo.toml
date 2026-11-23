@@ -1,0 +1,12 @@
+[package]
+name = "sandbox"
+version = "0.1.0"
+edition = "2024"
+autobins = false
+autoexamples = true
+
+[dependencies]
+# Add shared dependencies for all your single-file examples here:
+# serde = { version = "1", features = ["derive"] }
+# serde_json = "1"
+# tokio = { version = "1", features = ["full"] }
